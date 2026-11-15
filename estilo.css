@@ -281,7 +281,7 @@ img{max-width:100%;height:auto;display:block}
 .mundo-top .mundo-cab .btns{justify-content:center;margin-top:28px}
 .mundo-top .mundo-mapa{height:clamp(260px,min(46vw,calc(100svh - 300px)),640px);margin-top:clamp(12px,2.5vw,32px)}
 .mundo-pista{position:absolute;left:50%;bottom:0;transform:translateX(-50%);margin:0;font:500 10.5px/1.5 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--steel);white-space:nowrap;pointer-events:none}
-.mundo-info{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:clamp(48px,7vw,96px)}
+.mundo-info{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:clamp(48px,7vw,96px)}
 .mundo-info .panel h2{font-size:clamp(26px,3vw,38px);line-height:1.08;margin:14px 0}
 
 /* ── Globo final: "¿Dónde está tu próximo cliente?" ────────────────── */

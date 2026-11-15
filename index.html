@@ -15,7 +15,12 @@
     var d = document.documentElement, t = null, l = null;
     try { t = localStorage.getItem('bw-tema'); l = localStorage.getItem('bw-idioma'); } catch (e) {}
     d.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
-    if (!l) l = (navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+    if (!l) {
+      /* Idioma del navegador/país: el primero que sea español o inglés; si no, cercanos al español → ES, resto → EN */
+      var ls = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'es']);
+      for (var i = 0; i < ls.length && !l; i++) { var c = String(ls[i]).toLowerCase().slice(0, 2); if (c === 'es' || c === 'en') l = c; }
+      if (!l) l = /^(pt|it|ca|gl|eu)/.test(String(ls[0]).toLowerCase()) ? 'es' : 'en';
+    }
     d.lang = l === 'en' ? 'en' : 'es';
   })();
 </script>
@@ -94,7 +99,12 @@
       <div class="panel revelar">
         <p class="mono tq">// 02 — Global</p>
         <h2 data-i18n="i2.t">Proyectos internacionales <span>y bilingües.</span></h2>
-        <p data-i18n="i2.p">Para Europa, Norteamérica y Latinoamérica, en inglés y en español.</p>
+        <p data-i18n="i2.p">Nos adaptamos al idioma de preferencia.</p>
+      </div>
+      <div class="panel revelar">
+        <p class="mono tq" data-i18n="i3.k">// 03 — Identidad</p>
+        <h2 data-i18n="i3.t">Tu web, <span>adaptada a tu propia identidad.</span></h2>
+        <p data-i18n="i3.p">Diseñamos cada sitio a partir de tu marca, tu estilo y tu forma de comunicar.</p>
       </div>
     </div>
   </section>
@@ -112,7 +122,7 @@
       <div class="facts revelar">
         <div><p class="mono" data-i18n="f1.k">Qué hacemos</p><p data-i18n="f1.p">Desarrollo web, diseño digital y soluciones tecnológicas online.</p></div>
         <div><p class="mono" data-i18n="f2.k">Para quién</p><p data-i18n="f2.p">Empresas, marcas, profesionales independientes y emprendedores.</p></div>
-        <div><p class="mono" data-i18n="f3.k">Dónde</p><p data-i18n="f3.p">Europa, Norteamérica y Latinoamérica, en inglés y en español.</p></div>
+        <div><p class="mono" data-i18n="f3.k">Dónde</p><p data-i18n="f3.p">Desde Europa para el mundo.</p></div>
         <div><p class="mono" data-i18n="f4.k">Cómo</p><p data-i18n="f4.p">Diseño premium orientado a resultados que se pueden medir.</p></div>
       </div>
     </div>
@@ -141,7 +151,7 @@
     <div class="wrap">
       <div class="sh revelar">
         <p class="num">03 — Selected work</p>
-        <div><h2 data-i18n="w.t">Cinco rubros. <span>Cinco webs con identidad propia.</span></h2></div>
+        <div><h2 data-i18n="w.t">Nos adaptamos a tu rubro. <span>Webs con identidad propia.</span></h2></div>
       </div>
       <div class="obras revelar">
         <a class="obra destacada" href="trabajos/olea/" target="_blank" rel="noopener">
