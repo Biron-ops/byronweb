@@ -4,6 +4,11 @@
 
   // Textos en inglés. El español se toma del propio HTML.
   const EN = {
+    'x.cta': 'Get a proposal', 'x.cta2': 'Get a proposal →', 'x.eyebrow': 'International digital agency',
+    'x.h1': 'Digital experiences. <span>Built for growth.</span>', 'x.ver': 'View our work',
+    'x.n2': '02 — Services', 'x.n3': '03 — Selected work', 'x.n4': '04 — Why BYRONWEB', 'x.n5': '05 — Process', 'x.n6': '06 — Contact',
+    'x.scroll': 'Scroll', 'x.pie': 'Digital experiences. Built for growth.',
+    'x.pest': 'Studio', 'x.ptra': 'Work', 'x.ppro': 'Process', 'x.pcon': 'Contact', 'x.pofi': 'Offices',
     'nav.home': 'BYRONWEB, home', 'nav.estudio': 'Studio', 'nav.servicios': 'Services', 'nav.trabajo': 'Work', 'nav.proceso': 'Process',
     'nav.tema': 'Light or dark background',
     'h.lead': 'Strategy, design and web development for companies and entrepreneurs who want to grow in any market.',
