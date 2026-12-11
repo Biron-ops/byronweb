@@ -1,0 +1,20 @@
+# BYRONWEB - permite que buscadores e IA (Google, ChatGPT, Claude, Perplexity) lean la web
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://www.byronland.com/sitemap.xml
