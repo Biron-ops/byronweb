@@ -59,7 +59,7 @@
     'g.t': 'Where is your <em>next client?</em>',
     'c.t': 'Ready to grow online?',
     'c.lead': 'Tell us what you want to achieve. We’ll send you a proposal with scope, price and timeline.',
-    'c.of': 'Offices',
+    'c.of': 'We serve',
     'fm.t': 'Request a quote', 'fm.nombre': 'Name', 'fm.empresa': 'Company',
     'fm.nombre.ph': 'Your name', 'fm.empresa.ph': 'Optional', 'fm.email.ph': 'you@company.com',
     'fm.necesitas': 'What do you need?', 'fm.corp': 'Corporate website', 'fm.mant': 'Maintenance',
